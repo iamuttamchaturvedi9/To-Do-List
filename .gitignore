@@ -19,6 +19,5 @@ backend/**/bin/
 backend/**/obj/
 
 # Local database and transient SQLite files
-backend/TodoApi/todos.db
 backend/TodoApi/todos.db-shm
 backend/TodoApi/todos.db-wal
